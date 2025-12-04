@@ -1,0 +1,32 @@
+
+.region-filter-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.region-filter-container label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.region-filter-select {
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 0.65rem 1rem;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.region-filter-select:hover {
+    border-color: var(--text-muted);
+}
+
+.region-filter-select:focus {
+    outline: none;
+    border-color: var(--primary-accent);
+}

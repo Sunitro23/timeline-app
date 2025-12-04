@@ -1,0 +1,118 @@
+[
+  {
+    "id": "evt_1672531200000",
+    "region": "Asile des Morts-Vivants",
+    "title": "L'Évasion",
+    "description": "Ravenar, arraché à sa cellule par Oscar d’Astora, délivre Vladislav et Kaelith. Le trio, bientôt rejoint par Nemerion de Forossa, découvre la malédiction qui les ramène sans cesse à la vie. Usant de pots d’argile pour distraire le gardien, ils récupèrent armes et armures, terrassent le Démon de l’Asile par la ruse plus que par la force, puis fuient sur le dos d’un corbeau géant. Oscar, décide de partir seul à Lordran.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Ravenar, Vladislav, Kaelith, Oscar d'Astora, Nemerion de Forossa",
+      "Boss": "Démon de l'Asile"
+    },
+    "timestamp": 1672531200000,
+    "imageUrl": "https://pbs.twimg.com/media/FG0dNHKXsAE9AZW.jpg"
+  },
+  {
+    "id": "evt_1672617600000",
+    "region": "Vinheim",
+    "title": "Les Érudits de l’Académie du Dragon",
+    "description": "Le corbeau les jette dans la forêt de Vinheim. Le groupe retrouvent la ville et entrent dans une auberge. Mella et Némérion se battent mais finissent par s'allier sous les chants de Siegbard. Vladislav se lie d'amitié avec Petrus. Lautrec égorge une tavernière sous leurs yeux. Ravenar reçoit un cœur encore palpitant dédié à Fina. Grâce au sort de camouflage de Kaelith, ils pénètrent l’Académie du Dragon, affrontent des visions dans la salle des reflets et apprennent que Lloyd n’a peut-être jamais été un dieu. Petrus, découvrant que Vladislav était un mort-vivant, appelle discrètement des renforts : la Voie Blanche révèle son vrai visage.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Ravenar, Kaelith, Nemerion, Mella, Siegbard",
+      "Personnages rencontrés": "Lautrec, Petrus, Ysandra, Morgaine, Selythre",
+      "Ennemis": "Golem gardien, Petrus (Voie Blanche)"
+    },
+    "timestamp": 1672617600000,
+    "imageUrl": "https://cdnb.artstation.com/p/assets/images/images/049/419/773/large/haixing-gtgt22.jpg?1652444518"
+  },
+  {
+    "id": "evt_1672704000000",
+    "region": "Carim",
+    "title": "Traque et Trahison",
+    "description": "Fuyant Vinheim, ils libèrent Anastacia d’Astora et foulent les pavés noirs de Carim, terre de la Voie Blanche. Dans l’ombre, le culte de Velka les accueille dans les égouts. Ravenar, obsédé par son humanité perdue, sacrifie Siegbard sur le Monolithe des Âmes forgé par Bondold. Petrus est capturé, confesse l’emplacement de Lloyd, puis meurt. Vorag, rejoint les survivants.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Ravenar, Nemerion, Mella, Anastacia, Vorag",
+      "Personnages rencontrés": "Oswald, Trois Sœurs des Sables, Bondold",
+      "Ennemis": "Voie Blanche, Petrus",
+      "Boss": "Monolithe des Âmes (créé par Bondold)"
+    },
+    "timestamp": 1672704000000,
+    "imageUrl": "https://cdna.artstation.com/p/assets/images/images/025/838/904/4k/alessandro-paviolo-alessandro-paviolo-carim-artstation02.jpg?1587079551"
+  },
+  {
+    "id": "evt_1672790400000",
+    "region": "Route vers Thorolund",
+    "title": "Le Poids de la Vengeance",
+    "description": "Dans les ruines du monastère de son enfance, Vladislav découvre le massacre ordonné par Lloyd. Le groupe jure sa perte. Après une altercation avec Patches, dans les mines de Carim, Vorag révèle la trahison de Ravenar : Siegbard a été sacrifié de sang-froid. Ravenar fuit. Reah, Vince et Nico, prêtres de la Voie Blanche, confirment que Lloyd purge ses propres morts-vivants.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Nemerion, Mella, Anastacia, Vorag",
+      "Personnages rencontrés": "Patches, Reah, Vince, Nico",
+      "Ennemis": "Créatures des mines, Abeilles Pourrissantes"
+    },
+    "timestamp": 1672790400000,
+    "imageUrl": "https://i.pinimg.com/736x/07/79/f4/0779f446a023ce3d4c53c911797ab73c.jpg"
+  },
+  {
+    "id": "evt_1672876800000",
+    "region": "Thorolund",
+    "title": "La Mort d’un Dieu",
+    "description": "La « Main Droite » de Lloyd, colosse fanatique et victime, s’effondre sous leurs lames avec l'aide d'Oswin d’Oolacile, à la sortie de la mine. Au cœur du temple de Lloyd, Oscar est libéré, les adeptes de Velka massacrent les prêtres alentours. Le Chevalier Ailé tombe, emportant Mella dans la mort. Lloyd n’est qu’illusion : derrière le rideau, une carcasse pathétique. Vladislav et Vorag lui offrent la délivrance. Le corps de Mella repose sur leurs épaules quand ils quittent les lieux.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Nemerion, Anastacia, Oswin, Vorag",
+      "Boss": "Main Droite de Lloyd, Chevalier Ailé, Lloyd"
+    },
+    "timestamp": 1672876800000,
+    "imageUrl": "https://cdnb.artstation.com/p/assets/images/images/005/784/335/large/kah-yan-choong-snowy-ruins.jpg?1493750057"
+  },
+  {
+    "id": "evt_1672963200000",
+    "region": "Astora",
+    "title": "Adieu à Mella",
+    "description": "À Astora, on rend à Mella les honneurs d'un chevalier de Catarina. Une bête des Abysses est abattue. Dans le manoir familial en ruine d'Anastacia, elle apprend que ses sœurs Gardiennes du Feu sont parties vers l’Est. Oswin s’en va. Une femme énigmatique, Orile, se joint à eux.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Nemerion, Anastacia, Oscar, Oswin, Vorag",
+      "Personnages rencontrés": "Arno le Barde, Madame Branya, Marène la Pêcheuse, André le Forgeron, Orile",
+      "Boss": "Bête des Abysses"
+    },
+    "timestamp": 1672963200000,
+    "imageUrl": "https://cdnb.artstation.com/p/assets/images/images/026/267/619/large/yang-shaoxuan-astora.jpg?1588327711"
+  },
+  {
+    "id": "evt_1673006400000",
+    "region": "Les Profondeurs de Lordran",
+    "title": "Les Horreurs des Égouts",
+    "description": "Oscar retrouve Solaire d’Astora. Ensemble, ils guident le groupe dans les égouts sous Lordran. Saal, un homme-serpent, les suit. Le Dragon Béant est vaincu et une clé ancienne ouvre la voie vers le Bourg des Morts-Vivants.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Vladislav, Nemerion, Anastacia, Oscar, Solaire, Orile, Vorag, Saal",
+      "Personnages rencontrés": "Solaire, Saal",
+      "Boss": "Dragon Béant"
+    },
+    "timestamp": 1673006400000,
+    "imageUrl": "https://cdna.artstation.com/p/assets/images/images/002/892/520/large/henrik-karppinen-the-gaping-dragon.jpg?1466962202"
+  },
+  {
+    "id": "evt_1673049600001",
+    "region": "La Paroisse des Morts-Vivants",
+    "title": "Les Cloches de l’Éveil",
+    "description": "Au Sanctuaire Lige-Feu, le groupe apprend une nouvelle concernante : il faut sonner les deux cloches en même temps. Le groupe se divise. Nemerion, Saal, Orile, Anastacia et Vorag montent vers la cathédrale tandis que Vladislav, Solaire, Oscar et le Guerrier Déchu descendent à Izalith La Perdue. Bondold aide le groupe à Némérion à terrasser le Démon Taureau. Sous le Pont du Wyvern, Vorag, Anastacia et Bondold disparaissent. Domhnall révèle l’enlèvement d’Anastacia par deux silhouettes encapuchonnées. Au sommet, les Gargouilles tombent et la première cloche retentit. Mella réapparaît… mais possédant une personnalité différente.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Nemerion, Saal, Orile, Richard, Mella (altérée)",
+      "Personnages rencontrés": "Bondold, Domhnall de Zena, Mella (altérée)",
+      "Boss": "Démon Taureau, Gargouilles de pierre"
+    },
+    "timestamp": 1673049600000,
+    "imageUrl": "https://cdna.artstation.com/p/assets/images/images/036/023/160/large/rune-f-b-hansen-bell-gargoyle-01.jpg?1616525515"
+  },
+  {
+    "id": "evt_1673049600000",
+    "region": "Forteresse de Sen",
+    "title": "L’Épreuve des Pièges",
+    "description": "Les Cloches ont sonnné, les portes de Sen s’ouvrent. Nemerion, Saal, Orile, Richard et l’inquiétant Mella revenu d’entre les morts s’enfoncent dans la forteresse aux mille pièges mortels.",
+    "structuredDescription": {
+      "Personnages dans le groupe principal": "Nemerion, Saal, Orile, Richard, Mella (altérée)",
+      "Ennemis": "Hommes-Serpents, Géants",
+      "Boss": "Golem de Fer"
+    },
+    "timestamp": 1673049600000,
+    "imageUrl": "https://gamesartist.lon1.digitaloceanspaces.com/uploads/2024/12/myron-unzhakov-screenshot-12_test.jpg"
+  }
+]
